@@ -18,30 +18,30 @@ interface Testimonial {
 const testimonials: Testimonial[] = [
   {
     quote:
-      'Enginest matched me to a water-sanitation problem I actually had the skills to solve. Six months later we have a working pilot in two villages.',
+      'Enginest gave us the strategic clarity we could not find anywhere else. Three months in, our conversion rate doubled and we finally understood our market.',
     author: 'Priya Anand',
-    role: 'Mechanical Engineer, Field Deployment Lead',
+    role: 'Founder, HealthTech Startup',
     rating: 5,
   },
   {
     quote:
-      'The Innovation Engine cut three months of problem-discovery down to an afternoon. The match reasons alone were worth it.',
+      'The AI consultant cut months of guesswork down to an afternoon. The follow-up questions it asked were sharper than the ones from our paid advisors.',
     author: 'Marcus Chen',
-    role: 'Full-stack Engineer, Solo Builder',
+    role: 'CEO, B2B SaaS',
     rating: 5,
   },
   {
     quote:
-      'I came in looking for a side project. I left with a 12-month roadmap, a team template, and a problem worth my career.',
+      'I came in with an idea and left with a validated business model, a 12-month roadmap, and the confidence to raise our first round.',
     author: 'Sara Okafor',
-    role: 'Robotics Engineer, Hardware Lead',
+    role: 'Founder, Fintech Startup',
     rating: 5,
   },
   {
     quote:
-      'The playbooks are written for engineers, not generic startup founders. That difference shows up in every page.',
+      'The resources are written by people who have actually built companies, not theorists. That difference shows up in every single page.',
     author: 'David Park',
-    role: 'Research Engineer, Biotech',
+    role: 'Co-founder, Marketplace Startup',
     rating: 5,
   },
 ];
@@ -76,7 +76,7 @@ export default function Testimonials() {
             className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1A1A1A] mb-10"
           >
             What our{' '}
-            <span className="font-serif-accent-italic text-[#1E3A8A]">builders</span>{' '}
+            <span className="font-serif-accent-italic text-[#1E3A8A]">clients</span>{' '}
             say
           </motion.h2>
 

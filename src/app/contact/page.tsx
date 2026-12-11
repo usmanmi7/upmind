@@ -38,7 +38,7 @@ const contactInfo = [
     title: "Visit Us",
     detail: "123 Innovation Drive",
     description: "San Francisco, CA 94105",
-    color: "from-blue-500 to-blue-700",
+    color: "from-green-500 to-emerald-500",
   },
 ]
 
@@ -119,7 +119,7 @@ export default function ContactPage() {
                         </SelectTrigger>
                         <SelectContent>
                           <SelectItem value="general">General Inquiry</SelectItem>
-                          <SelectItem value="sales">Sales & Plans</SelectItem>
+                          <SelectItem value="sales">Sales & Pricing</SelectItem>
                           <SelectItem value="support">Technical Support</SelectItem>
                           <SelectItem value="partnership">Partnership</SelectItem>
                           <SelectItem value="feedback">Feedback</SelectItem>

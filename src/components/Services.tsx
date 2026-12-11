@@ -3,56 +3,56 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { Compass, Cpu, Users, BookOpen, Wrench, Sparkles, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Rocket, BarChart3, Megaphone, DollarSign, Users, Bot, ArrowRight, CheckCircle2 } from 'lucide-react';
 import Link from 'next/link';
 
 const services = [
   {
-    icon: Compass,
-    title: 'Problem Discovery',
+    icon: Rocket,
+    title: 'Startup Strategy & Validation',
     description:
-      'A curated database of 30+ real-world engineering problems sourced from WHO, UN, IEA, IPCC and more. Each problem comes with severity, scope, affected populations, and existing-solution analysis.',
-    features: ['26 problem categories', 'Severity & impact scoring', 'Regional & scope filters', 'Sources from multilateral orgs'],
+      'Validate your idea before investing time and money. We help you test assumptions, identify your market, and build a solid foundation.',
+    features: ['Market Research & Analysis', 'Idea Validation Sprints', 'Business Model Canvas', 'Competitive Landscape Mapping'],
     color: 'from-[#1E3A8A] to-[#93C5FD]',
   },
   {
-    icon: Sparkles,
-    title: 'AI Innovation Engine',
+    icon: BarChart3,
+    title: 'Product Development & Growth',
     description:
-      'Tell us your skills, interests, time, and team size. Our matching algorithm scores every problem in the database for fit, so you start with problems you can actually solve.',
-    features: ['Skill-coverage scoring', 'Interest overlap matching', 'Team & time constraints', 'Reason-highlight explanations'],
+      'From MVP to scale. Get expert guidance on product strategy, user acquisition, and growth loops that actually work.',
+    features: ['MVP Roadmap Planning', 'Product-Market Fit Analysis', 'Growth Hacking Strategies', 'User Retention Optimization'],
     color: 'from-[#3B82F6] to-[#1E3A8A]',
   },
   {
-    icon: Wrench,
-    title: 'Build Playbooks',
+    icon: Megaphone,
+    title: 'Marketing & Brand Building',
     description:
-      'Open any problem to see engineering solutions, a 4-phase build roadmap, required skills, and recommended team templates, everything you need to move from problem to project.',
-    features: ['Engineering solution briefs', '12-month roadmap templates', 'Skill requirement maps', 'Battle-tested team templates'],
+      'Build a brand that resonates and a marketing engine that scales. From content strategy to paid acquisition.',
+    features: ['Brand Identity & Positioning', 'Content Marketing Strategy', 'Paid Acquisition Playbook', 'Social Media Growth'],
     color: 'from-blue-500 to-blue-700',
   },
   {
-    icon: BookOpen,
-    title: 'Engineering Resources',
+    icon: DollarSign,
+    title: 'Fundraising & Investor Relations',
     description:
-      'Field guides, templates, and frameworks written for engineers, not generic startup advice. Reading lists, ethics frameworks, funding field guides, and lessons from builders in the field.',
-    features: ['Problem-discovery guides', 'Engineering skills self-assessment', 'Career paths for innovators', 'Open-source playbooks'],
-    color: 'from-[#93C5FD] to-[#1E3A8A]',
+      'Navigate the fundraising landscape with confidence. We help you prepare, pitch, and close your next round.',
+    features: ['Pitch Deck Optimization', 'Financial Model Building', 'Investor Introduction', 'Due Diligence Prep'],
+    color: 'from-orange-500 to-red-500',
   },
   {
     icon: Users,
-    title: 'Team Templates',
+    title: 'Team Building & Culture',
     description:
-      'Five battle-tested team structures for software, hardware, research, open source, and field-deployment projects, including role definitions, sizes, and hiring sequences.',
-    features: ['Lean software (3-5)', 'Hardware + software (5-8)', 'Research lab (3-6)', 'Field deployment (6-12)'],
-    color: 'from-indigo-500 to-blue-700',
+      'Your startup is only as strong as your team. Learn to hire, retain, and build a culture that scales.',
+    features: ['Hiring Frameworks', 'Culture Playbook', 'Compensation Strategy', 'Remote Team Management'],
+    color: 'from-[#93C5FD] to-[#1E3A8A]',
   },
   {
-    icon: Cpu,
-    title: 'Enginest AI',
+    icon: Bot,
+    title: 'AI & Digital Transformation',
     description:
-      'An AI assistant trained on our engineering innovation framework, interview-first protocol, problem framing, build decisions, and pointers to the right resources for where you are.',
-    features: ['Interview-first protocol', 'Problem framing help', 'Build-vs-research guidance', 'Resource recommendations'],
+      'Leverage AI to automate, optimize, and innovate. Stay ahead of the curve with practical AI implementation.',
+    features: ['AI Strategy Assessment', 'Automation Roadmap', 'AI-Powered Product Features', 'Data Infrastructure'],
     color: 'from-sky-500 to-blue-700',
   },
 ];
@@ -71,7 +71,7 @@ export default function Services() {
             transition={{ duration: 0.5 }}
             className="text-[#3B82F6] text-sm font-semibold tracking-[0.15em] uppercase block mb-4"
           >
-            WHAT WE BUILT
+            WHAT WE DO
           </motion.span>
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
@@ -81,7 +81,7 @@ export default function Services() {
           >
             Everything you need to{' '}
             <span className="font-serif-accent-italic text-[#1E3A8A]">build</span>{' '}
-            <span className="text-[#0F1B3D]">what matters</span>
+            <span className="text-[#0F1B3D]">& scale</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -89,7 +89,7 @@ export default function Services() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="text-[#666666] text-base sm:text-lg"
           >
-            A complete platform for engineers who want to spend their time on meaningful innovation, from problem discovery to deployment.
+            From idea validation to global expansion, our expert consultants guide you through every stage of your startup journey.
           </motion.p>
         </div>
 
@@ -131,10 +131,10 @@ export default function Services() {
           className="text-center mt-12"
         >
           <Link
-            href="/solve-them"
+            href="/contact"
             className="inline-flex items-center gap-2 bg-[#0F1B3D] text-white rounded-full px-8 py-3.5 text-sm sm:text-base font-medium hover:bg-[#1E3A8A] transition-colors duration-300 group shadow-lg shadow-[#0F1B3D]/10"
           >
-            Browse the Problem Database
+            Get Personalized Advice
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </motion.div>

@@ -3,7 +3,7 @@
 /**
  * Partners
  * ---------
- * Endless logo marquee for the "Problems sourced from" strip.
+ * Endless logo marquee for the "Trusted by teams at" strip.
  *
  * Implementation notes:
  *  - Track is duplicated ([...partners, ...partners]) so the visible row
@@ -24,107 +24,48 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 
-// ─── Inline SVG logos ───────────────────────────────────────────────────────
-// (Kept identical to the original — clean wordmark / emblem approximations,
-//  self-contained, no external image deps.)
+// ─── Inline SVG wordmarks ───────────────────────────────────────────────────
+// Clean monogram + wordmark style, self-contained, no external image deps.
 
-function WHOLogo() {
+function Wordmark({ mono, name, color = '#3B82F6' }: { mono: string; name: string; color?: string }) {
   return (
-    <svg viewBox="0 0 200 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="WHO">
+    <svg viewBox="0 0 200 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label={name} role="img">
       <g transform="translate(28, 40)">
-        <circle cx="0" cy="0" r="20" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <path d="M -20 0 Q -28 -8 -20 -16 M 20 0 Q 28 -8 20 -16 M -20 0 Q -28 8 -20 16 M 20 0 Q 28 8 20 16" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <line x1="0" y1="-14" x2="0" y2="14" stroke="#FFFFFF" strokeWidth="2" />
-        <path d="M 0 -14 Q 6 -8 0 -2 Q -6 4 0 10 Q 6 14 0 14" fill="none" stroke="#FFFFFF" strokeWidth="1.5" />
+        <rect x="-16" y="-16" width="32" height="32" rx="8" fill="none" stroke={color} strokeWidth="1.5" />
+        <text
+          x="0"
+          y="6"
+          textAnchor="middle"
+          fontFamily="Inter, sans-serif"
+          fontWeight="700"
+          fontSize="16"
+          fill="#FFFFFF"
+        >
+          {mono}
+        </text>
       </g>
-      <text x="68" y="50" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="24" fill="#FFFFFF" letterSpacing="1">WHO</text>
-    </svg>
-  );
-}
-
-function UNLogo() {
-  return (
-    <svg viewBox="0 0 200 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="UN">
-      <g transform="translate(28, 40)">
-        <circle cx="0" cy="0" r="18" fill="none" stroke="#FFFFFF" strokeWidth="1.5" />
-        <ellipse cx="0" cy="0" rx="8" ry="18" fill="none" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="-18" y1="0" x2="18" y2="0" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="0" y1="-18" x2="0" y2="18" stroke="#FFFFFF" strokeWidth="1" />
-        <path d="M -22 0 Q -32 -10 -28 -22 Q -20 -18 -18 -10" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <path d="M 22 0 Q 32 -10 28 -22 Q 20 -18 18 -10" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <path d="M -22 0 Q -32 10 -28 22 Q -20 18 -18 10" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <path d="M 22 0 Q 32 10 28 22 Q 20 18 18 10" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-      </g>
-      <text x="64" y="50" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="22" fill="#FFFFFF">UN</text>
-    </svg>
-  );
-}
-
-function UNICEFLogo() {
-  return (
-    <svg viewBox="0 0 220 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="UNICEF">
-      <g transform="translate(28, 40)">
-        <circle cx="0" cy="0" r="18" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <circle cx="-4" cy="-6" r="3" fill="#3B82F6" />
-        <path d="M -7 -2 Q -4 0 -1 -2 L -2 8 L -6 8 Z" fill="#3B82F6" />
-        <circle cx="4" cy="2" r="2" fill="#93C5FD" />
-        <path d="M 2 5 L 6 5 L 5 12 L 3 12 Z" fill="#93C5FD" />
-      </g>
-      <text x="58" y="50" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="18" fill="#FFFFFF" letterSpacing="0.5">UNICEF</text>
-    </svg>
-  );
-}
-
-function IEALogo() {
-  return (
-    <svg viewBox="0 0 200 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="IEA">
-      <g transform="translate(28, 40)">
-        <path d="M 0 -18 Q -8 -6 -10 4 Q -10 14 0 16 Q 10 14 10 4 Q 8 -6 0 -18 Z" fill="#3B82F6" />
-        <path d="M 0 -10 Q -4 -2 -4 4 Q -4 10 0 12 Q 4 10 4 4 Q 4 -2 0 -10 Z" fill="#93C5FD" />
-      </g>
-      <text x="50" y="50" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="24" fill="#FFFFFF" letterSpacing="2">IEA</text>
-    </svg>
-  );
-}
-
-function IPCCLogo() {
-  return (
-    <svg viewBox="0 0 200 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="IPCC">
-      <g transform="translate(28, 40)">
-        <circle cx="0" cy="0" r="18" fill="none" stroke="#FFFFFF" strokeWidth="1.5" />
-        <ellipse cx="0" cy="0" rx="8" ry="18" fill="none" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="-18" y1="-6" x2="18" y2="-6" stroke="#3B82F6" strokeWidth="1" />
-        <line x1="-18" y1="6" x2="18" y2="6" stroke="#3B82F6" strokeWidth="1" />
-        <line x1="0" y1="-18" x2="0" y2="18" stroke="#FFFFFF" strokeWidth="1" />
-      </g>
-      <text x="56" y="50" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="22" fill="#FFFFFF" letterSpacing="1">IPCC</text>
-    </svg>
-  );
-}
-
-function WorldBankLogo() {
-  return (
-    <svg viewBox="0 0 240 80" className="h-10 sm:h-12 lg:h-14 w-auto" aria-label="World Bank">
-      <g transform="translate(28, 40)">
-        <path d="M 0 -16 Q -16 -16 -16 0 Q -16 16 0 16 Q 16 16 16 0 Q 16 -16 0 -16 Z" fill="none" stroke="#3B82F6" strokeWidth="1.5" />
-        <line x1="-16" y1="0" x2="16" y2="0" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="-8" y1="-14" x2="-8" y2="14" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="8" y1="-14" x2="8" y2="14" stroke="#FFFFFF" strokeWidth="1" />
-        <line x1="0" y1="-16" x2="0" y2="16" stroke="#FFFFFF" strokeWidth="1" />
-      </g>
-      <text x="52" y="46" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="16" fill="#FFFFFF">World</text>
-      <text x="52" y="62" fontFamily="Inter, sans-serif" fontWeight="700" fontSize="16" fill="#FFFFFF">Bank</text>
+      <text
+        x="58"
+        y="48"
+        fontFamily="Inter, sans-serif"
+        fontWeight="700"
+        fontSize="20"
+        fill="#FFFFFF"
+        letterSpacing="0.5"
+      >
+        {name}
+      </text>
     </svg>
   );
 }
 
 const partners = [
-  { name: 'WHO', Logo: WHOLogo },
-  { name: 'UN', Logo: UNLogo },
-  { name: 'UNICEF', Logo: UNICEFLogo },
-  { name: 'IEA', Logo: IEALogo },
-  { name: 'IPCC', Logo: IPCCLogo },
-  { name: 'World Bank', Logo: WorldBankLogo },
+  { name: 'Cactus', Logo: () => <Wordmark mono="C" name="Cactus" /> },
+  { name: 'Vision', Logo: () => <Wordmark mono="V" name="Vision" color="#93C5FD" /> },
+  { name: 'Greenish', Logo: () => <Wordmark mono="G" name="Greenish" /> },
+  { name: 'Umbrella', Logo: () => <Wordmark mono="U" name="Umbrella" color="#93C5FD" /> },
+  { name: 'Network', Logo: () => <Wordmark mono="N" name="Network" /> },
+  { name: 'Leaf Labs', Logo: () => <Wordmark mono="L" name="Leaf Labs" color="#93C5FD" /> },
 ];
 
 // Duplicate the list so the track can scroll infinitely with no visible jump.
@@ -207,7 +148,7 @@ export default function Partners() {
           className="text-center text-white/40 text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase mb-8"
           data-reveal="fade"
         >
-          Problems sourced from
+          Trusted by teams at
         </p>
       </div>
 

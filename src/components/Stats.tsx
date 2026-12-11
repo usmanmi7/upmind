@@ -8,24 +8,24 @@ import Link from 'next/link';
 
 const stats = [
   {
-    value: '30+',
-    label: 'Curated world problems',
+    value: '95%',
+    label: 'Customer satisfaction',
     description:
-      'Hand-picked from WHO, UN, IEA, IPCC, and other authoritative sources, every entry is a real, build-worthy challenge.',
+      'Founders rate our consultants, resources, and AI insights as the support they needed to move forward with confidence.',
     icon: Compass,
   },
   {
-    value: '26',
-    label: 'Engineering categories',
+    value: '500+',
+    label: 'Startups helped',
     description:
-      'From energy and water to robotics, biotech, and space, problems span the full landscape of engineering work.',
+      'From idea validation to scaling, we have guided founders across every stage of the startup journey.',
     icon: Layers,
   },
   {
-    value: '5B+',
-    label: 'People affected',
+    value: '49%',
+    label: 'Average client growth',
     description:
-      'The problems in our index touch billions of lives. Engineering the right solution means mattering at planetary scale.',
+      'The average growth rate our clients see within the first 6 months of working with our consultants and platform.',
     icon: Globe,
   },
 ];
@@ -54,8 +54,8 @@ export default function Stats() {
               transition={{ duration: 0.6 }}
               className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-6 leading-tight"
             >
-              Built for engineers who want to{' '}
-              <span className="font-serif-accent-italic text-[#93C5FD]">ship</span> things that matter.
+              Over a decade helping early-stage businesses{' '}
+              <span className="font-serif-accent-italic text-[#93C5FD]">grow</span>.
             </motion.h2>
             <motion.p
               initial={{ opacity: 0, y: 30 }}
@@ -63,8 +63,8 @@ export default function Stats() {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="text-white/70 text-base sm:text-lg leading-relaxed mb-8"
             >
-              We curate real-world problems, match them to engineering skills with AI, and give you the
-              playbooks to actually build. No more clever tech in search of a problem.
+              From idea validation to advanced growth, we combine strategic insight with
+              AI-powered tools to give founders the guidance they need, when they need it.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -72,10 +72,10 @@ export default function Stats() {
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               <Link
-                href="/solve-them"
+                href="/auth/signup"
                 className="inline-flex items-center gap-2 bg-white text-black rounded-full px-7 py-3 text-sm sm:text-base font-semibold hover:bg-white/90 transition-colors duration-300 group shadow-lg shadow-black/20"
               >
-                Explore Problems
+                Get Started Free
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </motion.div>

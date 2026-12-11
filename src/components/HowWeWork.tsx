@@ -9,33 +9,33 @@ import Link from 'next/link';
 const steps = [
   {
     number: '1/5',
-    title: 'Discover Problems',
+    title: 'Initial Diagnosis',
     description:
-      'Browse 30+ curated world problems sourced from WHO, UN, IEA, IPCC and more. Filter by category, scope, and difficulty to find ones that resonate with your engineering skills.',
+      'We start with a deep-dive assessment of your current business landscape, identifying key challenges and untapped opportunities to build a clear roadmap forward.',
   },
   {
     number: '2/5',
-    title: 'Match Your Skills',
+    title: 'Strategic Planning',
     description:
-      'Run the AI Innovation Engine. Tell us your skills, interests, time, and team size, get a ranked shortlist of problems you are uniquely positioned to solve, with match reasons.',
+      'Based on our diagnosis, we craft a tailored strategic plan that aligns with your vision and sets measurable milestones for growth and innovation.',
   },
   {
     number: '3/5',
-    title: 'Read the Brief',
+    title: 'Implementation',
     description:
-      'Open any problem to see severity, impact, market need, affected regions, existing solutions, recommended team templates, and a 4-phase build roadmap ready to execute.',
+      'We work alongside your team to execute the strategy, ensuring every initiative is implemented with precision and aligned with your core objectives.',
   },
   {
     number: '4/5',
-    title: 'Build the Solution',
+    title: 'Optimization',
     description:
-      'Use the engineering solution briefs, skill requirements, and team templates to assemble a project. Tap our resources library for playbooks on every stage, from prototype to pilot.',
+      'Through continuous monitoring and data analysis, we refine and optimize strategies to maximize impact and adapt to evolving market conditions.',
   },
   {
     number: '5/5',
-    title: 'Ship & Scale',
+    title: 'Scale & Grow',
     description:
-      'Deploy, measure, iterate. Open-source where appropriate, find funding through our field guide, and turn an engineering project into a venture, paper, or infrastructure that lasts.',
+      'With proven processes in place, we help you scale sustainably, expanding reach, deepening impact, and building long-term competitive advantage.',
   },
 ];
 
@@ -73,10 +73,10 @@ export default function HowWeWork() {
 
           {/* CTA */}
           <Link
-            href="/solve-them"
+            href="/contact"
             className="inline-flex items-center gap-2 bg-white text-black rounded-full px-7 py-3 text-sm sm:text-base font-semibold hover:bg-white/90 transition-colors duration-300 self-start mb-8 group shadow-lg shadow-black/20"
           >
-            Start Exploring
+            Book a Consultation
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </Link>
 
@@ -121,7 +121,7 @@ export default function HowWeWork() {
         >
           <img
             src="/images/howwework-team.jpg"
-            alt="Engineer reviewing a world map of problems on a display"
+            alt="Consultants and founders working together on strategy"
             className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.4s] ease-out group-hover/img:scale-105"
           />
           {/* Light navy edge gradient — bleeds the image into the navy panel on the left for a seamless split-section feel */}

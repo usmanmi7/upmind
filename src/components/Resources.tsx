@@ -11,25 +11,25 @@ const resources = [
   {
     image: '/images/resources/guide.jpg',
     tag: 'Guide',
-    title: 'How to Find Problems Worth Solving',
+    title: 'Startup Validation Playbook',
     description:
-      'A field guide for engineers, sourcing real problems from WHO, UN, IEA, and direct field research instead of brainstorming from a whiteboard.',
+      'A step-by-step framework to test your assumptions, validate your market, and avoid costly mistakes before launch.',
     link: '/resources',
   },
   {
     image: '/images/resources/template.jpg',
-    tag: 'Template',
-    title: 'Engineering Project Roadmap (12-month)',
+    tag: 'Masterclass',
+    title: 'Fundraising Masterclass',
     description:
-      'A 4-phase roadmap template, validation, prototype, pilot, scale, with milestones, deliverables, and exit criteria for engineering innovation projects.',
+      'Learn how to craft a compelling pitch, identify the right investors, and navigate the fundraising process with confidence.',
     link: '/resources',
   },
   {
     image: '/images/resources/reading-list.jpg',
-    tag: 'Reading List',
-    title: 'Reading List for Engineering Innovators',
+    tag: 'Toolkit',
+    title: 'Growth Strategy Toolkit',
     description:
-      '30 essential books, papers, and long-form essays for engineers who want to build things that matter, across systems, climate, AI, and field work.',
+      'Ready-to-use templates for roadmap planning, OKR setting, and growth experiments that drive measurable results.',
     link: '/resources',
   },
 ];
@@ -57,7 +57,7 @@ export default function Resources() {
             className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1A1A1A] mb-4"
           >
             Playbooks for{' '}
-            <span className="font-serif-accent-italic text-[#1E3A8A]">builders</span>
+            <span className="font-serif-accent-italic text-[#1E3A8A]">founders</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -65,7 +65,7 @@ export default function Resources() {
             transition={{ duration: 0.6, delay: 0.15 }}
             className="text-[#666666] text-base sm:text-lg"
           >
-            Field guides, templates, and frameworks written for engineers, not generic startup advice.
+            Guides, templates, and frameworks from seasoned consultants, written for real startup journeys.
           </motion.p>
         </div>
 

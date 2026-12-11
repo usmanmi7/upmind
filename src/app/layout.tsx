@@ -28,10 +28,10 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "Enginest, Engineering Innovation Platform",
+  title: "Enginest — Startup Consulting Platform",
   description:
-    "We help engineers find problems worth solving. Curated world problems, AI-powered skill matching, and playbooks for builders who want to make things that matter.",
-  keywords: ["Enginest", "engineering innovation", "problems worth solving", "innovation engine", "build"],
+    "Strategy that scales with you. From validation to growth, get the tools, insights, and expert guidance your startup needs, all in one platform.",
+  keywords: ["Enginest", "startup consulting", "business consulting", "startup growth", "validation", "fundraising", "startup strategy"],
   authors: [{ name: "Enginest" }],
   icons: {
     icon: [

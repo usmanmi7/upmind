@@ -16,15 +16,15 @@ interface NavLink {
 }
 
 const navLinks: NavLink[] = [
-  { label: "Enginest AI", href: "/ai-assistant", icon: Sparkles },
+  { label: "Services", href: "/services" },
+  { label: "Pricing", href: "/pricing" },
   { label: "Resources", href: "/resources" },
-  { label: "Solve Them", href: "/solve-them" },
   { label: "About", href: "/about" },
 ]
 
 const moreLinks: NavLink[] = [
   { label: "Success Stories", href: "/success-stories", icon: Trophy },
-  { label: "Services", href: "/services", icon: Briefcase },
+  { label: "AI Assistant", href: "/ai-assistant", icon: Sparkles },
   { label: "Careers", href: "/careers", icon: Briefcase },
   { label: "FAQ", href: "/faq", icon: HelpCircle },
 ]

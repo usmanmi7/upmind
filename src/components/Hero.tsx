@@ -68,7 +68,7 @@ export default function Hero() {
           <span className="inline-flex items-center gap-2 bg-[#3B82F6]/10 border border-[#3B82F6]/30 text-[#93C5FD] text-sm px-4 py-1.5 rounded-full font-medium backdrop-blur-sm">
             <span className="w-1.5 h-1.5 bg-[#3B82F6] rounded-full animate-pulse" />
             <Sparkles className="w-3.5 h-3.5" />
-            Engineering Innovation Platform
+            Now with AI-powered insights
           </span>
         </motion.div>
 
@@ -79,9 +79,9 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.15 }}
           className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-[1.05] mb-7 tracking-tight drop-shadow-md"
         >
-          Find problems{' '}
-          <span className="font-serif-accent-italic text-[#93C5FD]">worth</span>{' '}
-          <span className="text-[#3B82F6]">solving</span>
+          Strategy that{' '}
+          <span className="font-serif-accent-italic text-[#93C5FD]">scales</span>{' '}
+          <span className="text-[#3B82F6]">with you</span>
         </motion.h1>
 
         {/* Subheadline */}
@@ -91,8 +91,8 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-white/85 text-lg sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed drop-shadow-md"
         >
-          Curated world problems, an AI engine that matches them to your engineering skills,
-          and playbooks for builders who want to ship things that matter.
+          From validation to growth, get the tools, insights, and expert guidance
+          your startup needs, all in one platform.
         </motion.p>
 
         {/* CTA Buttons */}
@@ -113,18 +113,17 @@ export default function Hero() {
           ) : (
             <>
               <Link
-                href="/solve-them"
+                href="/auth/signup"
                 className="bg-white text-black rounded-full px-8 py-3.5 text-base font-semibold hover:bg-white/90 transition-all duration-300 shadow-lg shadow-black/20 flex items-center gap-2 group"
               >
-                Explore Problems
+                Get Started Free
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
-                href="/dashboard/innovation-engine"
+                href="/contact"
                 className="text-white bg-white/10 border border-white/30 rounded-full px-8 py-3.5 text-base font-medium hover:bg-white/20 hover:border-white/50 backdrop-blur-md transition-all duration-300 flex items-center gap-2"
               >
-                <Sparkles className="w-4 h-4" />
-                Try Innovation Engine
+                Book a Demo
               </Link>
             </>
           )}
@@ -139,17 +138,17 @@ export default function Hero() {
         >
           <span className="flex items-center gap-2">
             <span className="w-1 h-1 rounded-full bg-[#3B82F6]" />
-            30+ curated problems
+            No credit card required
           </span>
           <span className="hidden sm:inline text-white/30">|</span>
           <span className="flex items-center gap-2">
             <span className="w-1 h-1 rounded-full bg-[#3B82F6]" />
-            Sourced from WHO, UN, IEA
+            14-day free trial
           </span>
           <span className="hidden sm:inline text-white/30">|</span>
           <span className="flex items-center gap-2">
             <span className="w-1 h-1 rounded-full bg-[#3B82F6]" />
-            Skill-matched by AI
+            Cancel anytime
           </span>
         </motion.div>
       </div>

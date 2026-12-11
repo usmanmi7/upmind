@@ -20,16 +20,16 @@ export default function PublicFooter() {
               />
             </Link>
             <p className="text-sm text-white/60">
-              An engineering innovation platform. Find problems worth solving, match your skills with AI, and build things that matter.
+              A startup consulting platform. Strategy, resources, AI insights, and expert consultants to help your business scale.
             </p>
           </div>
           <div>
             <h4 className="font-semibold mb-3 text-sm">Product</h4>
             <ul className="space-y-2 text-sm text-white/60">
               <li><Link href="/services" className="hover:text-[#3B82F6] transition-smooth">Services</Link></li>
+              <li><Link href="/pricing" className="hover:text-[#3B82F6] transition-smooth">Pricing</Link></li>
               <li><Link href="/resources" className="hover:text-[#3B82F6] transition-smooth">Resources</Link></li>
               <li><Link href="/success-stories" className="hover:text-[#3B82F6] transition-smooth">Success Stories</Link></li>
-              <li><Link href="/solve-them" className="hover:text-[#3B82F6] transition-smooth">Solve Them</Link></li>
             </ul>
           </div>
           <div>

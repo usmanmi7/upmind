@@ -6,9 +6,9 @@ import { Linkedin, Twitter, Instagram, ArrowRight } from 'lucide-react';
 
 const productLinks = [
   { label: 'Services', href: '/services' },
-  { label: 'Success Stories', href: '/success-stories' },
+  { label: 'Pricing', href: '/pricing' },
   { label: 'Resources', href: '/resources' },
-  { label: 'Solve Them', href: '/solve-them' },
+  { label: 'Success Stories', href: '/success-stories' },
 ];
 
 const companyLinks = [
@@ -42,8 +42,8 @@ export default function Footer() {
               />
             </Link>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs mb-6">
-              An engineering innovation platform. We help engineers find
-              problems worth solving, curated, AI-matched, and ready to build.
+              A startup consulting platform. Strategy, resources, AI insights, and expert
+              consultants to help your business scale.
             </p>
             {/* Newsletter CTA */}
             <div className="flex items-center gap-2">

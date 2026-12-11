@@ -10,7 +10,7 @@ export default function About() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: '-50px' });
 
-  const tags = ['Problem-First', 'AI-Matched', 'Open Source', 'Engineer-Built', 'Impact-Focused'];
+  const tags = ['Strategy', 'Validation', 'Growth', 'Fundraising', 'AI Insights', 'Consultants'];
 
   return (
     <section className="bg-white py-16 sm:py-20 lg:py-24">
@@ -26,25 +26,22 @@ export default function About() {
               OUR STORY
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1A1A1A] mb-6 leading-tight">
-              Built by engineers, for{' '}
-              <span className="font-serif-accent-italic text-[#1E3A8A]">builders</span>
+              Born from the trenches of{' '}
+              <span className="font-serif-accent-italic text-[#1E3A8A]">startup</span> life
             </h2>
             <p className="text-[#666666] text-base sm:text-lg leading-relaxed mb-6">
-              Enginest was founded by engineers who kept watching talented friends build clever
-              solutions in search of problems. The pattern was always the same, a beautiful
-              technical idea, a missing market, a slow drift toward irrelevance. The technology
-              wasn&apos;t the bottleneck. The problem selection was.
+              Enginest was founded by a team of entrepreneurs, consultants, and technologists who
+              experienced firsthand the challenges of building and scaling startups. We saw too
+              many promising ideas fail, not because of bad products, but because of bad strategy.
             </p>
             <p className="text-[#666666] text-base sm:text-lg leading-relaxed mb-6">
-              So we flipped the workflow. Instead of starting from what you can build, start from
-              what actually needs building. We curate real, documented problems from WHO, UN, IEA,
-              IPCC, and other authoritative sources, then match them to the engineering skills
-              that can actually move the needle.
+              That&apos;s why we built Enginest: a platform that bridges the gap between raw ambition
+              and structured execution. We combine the human expertise of seasoned consultants with
+              AI-powered tools that give founders the insights they need, when they need them.
             </p>
             <p className="text-[#666666] text-base sm:text-lg leading-relaxed mb-8">
-              Today, Enginest is the home for engineers who want their work to matter: a curated
-              problem database, an AI Innovation Engine for skill matching, playbooks for building,
-              and a community of people shipping things that count.
+              Today, we&apos;ve helped over 500 startups across 20+ industries turn their visions into
+              viable, growing businesses. And we&apos;re just getting started.
             </p>
 
             {/* CTA Buttons */}
@@ -57,10 +54,10 @@ export default function About() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
-                href="/solve-them"
+                href="/contact"
                 className="inline-flex items-center gap-2 border border-[#0F1B3D]/20 text-[#0F1B3D] rounded-full px-7 py-3 text-sm sm:text-base font-medium hover:bg-[#0F1B3D] hover:text-white transition-all duration-300"
               >
-                Browse Problems
+                Contact Us
               </Link>
             </div>
           </motion.div>
@@ -79,14 +76,13 @@ export default function About() {
 
               <div className="relative z-10">
                 <h3 className="text-[#1A1A1A] font-semibold text-lg sm:text-xl mb-2">
-                  Curated problems
+                  Performance
                 </h3>
                 <div className="text-6xl sm:text-7xl lg:text-8xl font-bold font-heading text-[#3B82F6] mb-6">
-                  30+
+                  49%
                 </div>
                 <p className="text-[#666666] text-sm mb-6">
-                  Real-world engineering problems sourced from WHO, UN, IEA, IPCC, World Bank, and
-                  more, each one validated, sized, and ready for an engineering team to attack.
+                  Average growth rate for our clients within the first 6 months of partnership.
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {tags.map((tag) => (
